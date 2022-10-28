@@ -83,5 +83,6 @@ At first, we direct logs to the console. The full logging experience happens by 
 1. Add some other routes for educational purposes;
 2. Authenticate route;
 3. Extend to update a PostgreSQL database;
-4. Provide same labels to both ```KNEX_ENV``` and ```NODE_ENV```. 
+4. Provide same labels to both ```KNEX_ENV``` and ```NODE_ENV```;
+5. Provide different setups for dev and production environments (for debug and performance reasons);
 
