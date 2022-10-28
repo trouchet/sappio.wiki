@@ -35,7 +35,7 @@ There are below environment variables for the node app to work properly. We list
 We must first install the required libraries to run and host, locally or remotely, the app. Therefore, we run the command below.
 
 ```
->>> npm run build
+npm run build
 ```
 
 ## How to run and deploy
@@ -45,15 +45,17 @@ You may utilize some cloud service to host the app, like AWS EC2, Azure, or GClo
 We use [Docker](https://docs.docker.com/) for build and run the application with ```npm run``` command below:
 
 ```
->>> npm run docker:clean --tag=IMAGE-NAME0
->>> npm run docker:deploy --tag=IMAGE-NAME --from=8080 --to=8080
+npm run docker:clean --tag=IMAGE-NAME0
+npm run docker:deploy --tag=IMAGE-NAME --from=8080 --to=8080
 ```
 
 ## How to stop and remove
 
 You must follow the instructions below to stop and remove the service on the docker daemon:
 
-```>>> npm run docker:clean --tag=IMAGE-NAME```
+```
+npm run docker:clean --tag=IMAGE-NAME
+```
 
 After the command run, we will not see the deployed app by command run ```docker ps -a``` anymore. 
 
