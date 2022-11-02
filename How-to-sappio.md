@@ -1,20 +1,18 @@
 ## Table of contents
 
 1. [Description](#description)
-2. [How to setup](#how-to-setup)
-3. [How to build](#how-to-build)
-4. [How to run and deploy](#how-to-run-and-deploy)
-5. [How to stop and remove](#how-to-stop-and-remove)
-6. [How to define routes](#how-to-define-routes)
-7. [Available endpoint routes](#available-endpoint-routes)
-8. [Logging](#logging)
-9. [Backlog](#backlog)
+2. [How to](#how-to)
+3. [Available endpoint routes](#available-endpoint-routes)
+4. [Logging](#logging)
+5. [Backlog](#backlog)
 
 ## Description
 
 A simple logging app.
 
-## How to setup
+## How to 
+
+### Setup
 
 There are below environment variables for the node app to work properly. We list them in the table below: 
 
@@ -31,7 +29,7 @@ There are below environment variables for the node app to work properly. We list
 | KNEX_ENV      | docker/test/production         | test       | Yes       |
 | LOGTAIL_TOKEN | docker/test/production         | string     | Yes        |
 
-## How to build
+### Build
 
 We must first install the required libraries to run and host, locally or remotely, the app. Therefore, we run the command below.
 
@@ -39,7 +37,7 @@ We must first install the required libraries to run and host, locally or remotel
 npm run build
 ```
 
-## How to run and deploy
+### Run and deploy
 
 You may utilize some cloud service to host the app, like AWS EC2, Azure, or GCloud, but also we might run it locally. 
 
@@ -50,7 +48,7 @@ npm run docker:clean --tag=IMAGE-NAME
 npm run docker:deploy --tag=IMAGE-NAME --from=8080 --to=8080
 ```
 
-## How to stop and remove
+### Stop and remove
 
 You must follow the instructions below to stop and remove the service on the docker daemon:
 
@@ -60,7 +58,7 @@ npm run docker:clean --tag=IMAGE-NAME
 
 After the command run, we will not see the deployed app by command run ```docker ps -a``` anymore. 
 
-## How to define routes
+### Define routes
 
 The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/server.js```
 
