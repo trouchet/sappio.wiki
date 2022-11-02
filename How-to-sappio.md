@@ -62,7 +62,7 @@ After the command run, we will not see the deployed app by command run ```docker
 
 ## How to define routes
 
-The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with another file ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/server.js```
+The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/server.js```
 
 In both cases, we utilize the library [swagger-jsdoc](https://www.npmjs.com/package/swagger-jsdoc) to interpret the comments near routes. However, the documentation on the library
 [swagger-autogen](https://www.npmjs.com/package/swagger-autogen#schema-and-definitions) is useful for route extension. We define the swagger route on ```$host/swagger```
@@ -88,7 +88,7 @@ At first, we direct logs to the console. The full logging experience happens by 
 
 1. Add some other routes for educational purposes;
 2. Authenticate route;
-3. Extend to update a PostgreSQL database;
-4. Provide same labels to both ```KNEX_ENV``` and ```NODE_ENV```;
-5. Provide different setups for dev and production environments (fodebuggingug and performance reasons);
+3. Extend to create and seed an initial PostgreSQL database;
+4. Provide same environment labels on both environment variables ```KNEX_ENV``` and ```NODE_ENV```;
+5. Provide different setups for dev and production environments (for debugging and performance);
 
