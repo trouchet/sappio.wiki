@@ -29,7 +29,7 @@ There are below environment variables for the node app to work properly. We list
 | DB_PORT       | Database port                  | 5432       | Yes       |
 | NODE_ENV      | test/production environment    | test       | No        |
 | KNEX_ENV      | docker/test/production         | test       | Yes       |
-| LOGTAIL_TOKEN | docker/test/production         | string     | No        |
+| LOGTAIL_TOKEN | docker/test/production         | string     | Yes        |
 
 ## How to build
 
