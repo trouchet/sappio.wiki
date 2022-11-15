@@ -16,18 +16,14 @@ A simple logging app.
 
 There are below environment variables for the node app to work properly. We list them in the table below: 
 
-| Name          | Reference description          | Default    | Optional  | 
-|---------------|--------------------------------|------------|-----------|
-| APP_PORT      | 0-65535                        | 8080       | Yes       |
-| JWT_KEY       | string                         | 1234       | Yes       |
-| DB_HOST       | Cloud host                     | localhost  | Yes       |
-| DB_USER       | Database user                  | postgres   | Yes       |
-| DB_PASSWORD   | Database user password         | postgres   | Yes       |
-| DB_NAME       | Database table name            | sappio     | Yes       |
-| DB_PORT       | Database port                  | 5432       | Yes       |
-| NODE_ENV      | test/production environment    | test       | No        |
-| KNEX_ENV      | docker/test/production         | test       | Yes       |
-| LOGTAIL_TOKEN | docker/test/production         | string     | Yes        |
+| Name          | Reference description          | Default     | Optional  | 
+|---------------|--------------------------------|-------------|-----------|
+| APP_INIT_PORT | 0-65535                        | 3000        | Yes       |
+| NUM_PORTS=    | Mumber of listen ports         | 1           | Yes       |
+| JWT_KEY       | string                         | 1234        | Yes       |
+| NODE_ENV      | development/production         | development | No        |
+| KNEX_ENV      | docker/development/production  | test        | Yes       |
+| LOGTAIL_TOKEN | docker/development/production  | string      | Yes       |
 
 ### Build
 
