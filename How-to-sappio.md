@@ -4,7 +4,7 @@
 2. [How to](#how-to)
 3. [Available endpoint routes](#available-endpoint-routes)
 4. [Logging](#logging)
-5. [Load balancer](#load-balancer
+5. [Load balancer](#load-balancer)
 6. [Backlog](#backlog)
 
 ## Description
