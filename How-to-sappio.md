@@ -56,7 +56,7 @@ After the command run, we will not see the deployed app by command run ```docker
 
 ### Define routes
 
-The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/server.js```
+The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/app.js```
 
 In both cases, we utilize the library [swagger-jsdoc](https://www.npmjs.com/package/swagger-jsdoc) to interpret the comments near routes. However, the documentation on the library
 [swagger-autogen](https://www.npmjs.com/package/swagger-autogen#schema-and-definitions) is useful for route extension. We define the swagger route on ```$host/swagger```
