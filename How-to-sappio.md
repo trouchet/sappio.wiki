@@ -81,8 +81,7 @@ At first, we direct logs to the console. The full logging experience happens by 
 ## Backlog
 
 1. Add some other routes for educational purposes;
-2. Authenticate route;
-3. Extend to create and seed an initial PostgreSQL database;
-4. Provide same environment labels on both environment variables ```KNEX_ENV``` and ```NODE_ENV```;
-5. Provide different setups for dev and production environments (for debugging and performance);
+2. Authenticate utilitary function;
+3. Create and seed an initial (choosable?) database;
+5. Provide different setups for development and production environments (for debugging and performance);
 
