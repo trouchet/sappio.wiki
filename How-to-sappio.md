@@ -2,9 +2,7 @@
 
 1. [Description](#description)
 2. [How to](#how-to)
-3. [Available endpoint routes](#available-endpoint-routes)
-4. [Logging](#logging)
-5. [Load balancer](#load-balancer)
+4. [Features](#features)
 6. [Backlog](#backlog)
 
 ## Description
@@ -62,7 +60,9 @@ The available routes are on file ```/core/routes/root.js```. You may either defi
 In both cases, we utilize the library [swagger-jsdoc](https://www.npmjs.com/package/swagger-jsdoc) to interpret the comments near routes. However, the documentation on the library
 [swagger-autogen](https://www.npmjs.com/package/swagger-autogen#schema-and-definitions) is useful for route extension. We define the swagger route on ```$host/swagger```
 
-## Available endpoint routes
+## Features
+
+### Available endpoint routes
 
 We may go on the browser and type in the URL field the text ```$APP_HOST:$APP_PORT``` followed by available routes. The available routes are below to consult:
 
@@ -75,11 +75,11 @@ We may go on the browser and type in the URL field the text ```$APP_HOST:$APP_PO
 
 __TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those available on project root folder ```/config/.env```
 
-## Logging
+### Logging
 
 At first, we direct logs to the console. The full logging experience happens by sign-up to [LogTail](https://betterstack.com/logtail) and adequate environment variable ```.env``` fill up with row ```LOGTAIL_TOKEN=XXXXX```. The string ```XXXXX``` refers to the respective provided token string.
 
-## Load balancer
+### Load balancer
 
 This feature is still incipient due internal errors and further stress tests. To run it on the current state, run the command below: 
 
