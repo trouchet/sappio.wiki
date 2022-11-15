@@ -19,7 +19,7 @@ There are below environment variables for the node app to work properly. We list
 | Name          | Reference description          | Default     | Optional  | 
 |---------------|--------------------------------|-------------|-----------|
 | APP_INIT_PORT | 0-65535                        | 3000        | Yes       |
-| NUM_PORTS=    | Mumber of listen ports         | 1           | Yes       |
+| NUM_PORTS     | Mumber of listen ports         | 1           | Yes       |
 | JWT_KEY       | string                         | 1234        | Yes       |
 | NODE_ENV      | development/production         | development | No        |
 | KNEX_ENV      | docker/development/production  | test        | Yes       |
