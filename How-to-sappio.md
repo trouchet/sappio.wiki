@@ -79,12 +79,6 @@ __TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those availa
 
 At first, we direct logs to the console. The full logging experience happens by sign-up to [LogTail](https://betterstack.com/logtail) and adequate environment variable ```.env``` fill up with row ```LOGTAIL_TOKEN=XXXXX```. The string ```XXXXX``` refers to the respective provided token string.
 
-### Load balancer
-
-This feature is still incipient due internal errors and further stress tests. To run it on the current state, run the command below: 
-
-`node_modules/.bin/concurrently "node index.js" "node core/load_balancer.js"`
-
 ## Backlog
 
 1. Add some other routes for educational purposes;
