@@ -18,7 +18,7 @@ There are below environment variables for the node app to work properly. We list
 | Name          | Reference description          | Default     | Optional  | 
 |---------------|--------------------------------|-------------|-----------|
 | APP_INIT_PORT | 0-65535                        | 3000        | Yes       |
-| NUM_PORTS     | Mumber of listen ports         | 1           | Yes       |
+| NUM_PORTS     | Mumber of listen ports         | 42          | Yes       |
 | JWT_KEY       | string                         | 1234        | Yes       |
 | NODE_ENV      | development/production         | development | No        |
 | KNEX_ENV      | docker/development/production  | test        | Yes       |
@@ -55,7 +55,7 @@ After the command run, we will not see the deployed app by command run ```docker
 
 ### Define routes
 
-The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/app.js```
+The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with the extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/app.js```
 
 In both cases, we utilize the library [swagger-jsdoc](https://www.npmjs.com/package/swagger-jsdoc) to interpret the comments near routes. However, the documentation on the library
 [swagger-autogen](https://www.npmjs.com/package/swagger-autogen#schema-and-definitions) is useful for route extension. We define the swagger route on ```$host/swagger```
@@ -78,6 +78,17 @@ __TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those availa
 ### Logging
 
 At first, we direct logs to the console. The full logging experience happens by sign-up to [LogTail](https://betterstack.com/logtail) and adequate environment variable ```.env``` fill up with row ```LOGTAIL_TOKEN=XXXXX```. The string ```XXXXX``` refers to the respective provided token string.
+
+### Recommended practices
+
+Good practices for express performance improvement include:
+
+- Use seldom synchronous functions;
+- Handle exceptions properly, using [try-catch](https://expressjs.com/en/advanced/best-practice-performance.html#use-try-catch) or [promises](https://expressjs.com/en/advanced/best-practice-performance.html#use-promises).
+- Run your app in a cluster: You can increase the performance of a Node.js app greatly by launching a cluster of processes (a cluster runs multiple instances of the app, distributing the load and tasks among the instances).
+- Cache request results, so that your app does not repeat the operation to serve the same request repeatedly.
+- Use a load balancer: run multiple instances of it and distribute the traffic, like [Nginx](http://nginx.org/en/docs/http/load_balancing.html) or [HAProxy](https://www.digitalocean.com/community/tutorials/an-introduction-to-haproxy-and-load-balancing-concepts).
+- Use a reverse proxy: it performs supporting operations on the requests. It can handle error pages, compression, caching, serving files, and load balancing among other things.
 
 ## Backlog
 
