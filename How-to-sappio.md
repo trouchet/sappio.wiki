@@ -81,7 +81,7 @@ __TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those availa
 
 At first, we direct logs to the console. The full logging experience happens by sign-up to [LogTail](https://betterstack.com/logtail) and adequate environment variable ```.env``` fill up with row ```LOGTAIL_TOKEN=XXXXX```. The string ```XXXXX``` refers to the respective provided token string.
 
-### Recommended practices
+## Recommended practices
 
 Express itself suggests several good practices here: https://expressjs.com/en/advanced/best-practice-performance.html. Good practices for express performance improvement include:
 
