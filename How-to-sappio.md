@@ -3,9 +3,8 @@
 1. [Description](#description)
 2. [How to](#how-to)
 3. [Features](#features)
-4. [Backlog](#backlog)
-5. [Recommended practices](#recommended-practices)
-
+4. [Recommended practices](#recommended-practices)
+5. [Backlog](#backlog)
 
 ## Description
 
