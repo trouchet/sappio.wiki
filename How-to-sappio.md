@@ -85,17 +85,17 @@ At first, we direct logs to the console. The full logging experience happens by 
 
 Express itself suggests several good practices here: https://expressjs.com/en/advanced/best-practice-performance.html. Good practices for express performance improvement include:
 
-- Synchronous and asynchronous functions: do it performatically;
-- Handle exceptions properly, using [try-catch](https://expressjs.com/en/advanced/best-practice-performance.html#use-try-catch) or [promises](https://expressjs.com/en/advanced/best-practice-performance.html#use-promises).
-- Run your app in a cluster: You can increase the performance of a Node.js app greatly by launching a cluster of processes (a cluster runs multiple instances of the app, distributing the load and tasks among the instances).
-- Cache request results: your app may not repeat the operation to serve the same request repeatedly.
-- Use a load balancer: run multiple instances of it and distribute the traffic, like [Nginx](http://nginx.org/en/docs/http/load_balancing.html) or [HAProxy](https://www.digitalocean.com/community/tutorials/an-introduction-to-haproxy-and-load-balancing-concepts).
+- Synchronous and asynchronous functions: do it performatively;
+- Handle exceptions properly: by [try-catch](https://expressjs.com/en/advanced/best-practice-performance.html#use-try-catch) or [promises](https://expressjs.com/en/advanced/best-practice-performance.html#use-promises).
+- Run your app in a cluster: we increase Node.js app performance greatly by launching a processes cluster (a cluster runs multiple instances of the app, distributing the load and tasks among the instances).
+- Cache request results: your app may not repeat the operation to serve the same request repeatedly. A performative caching uses some unique id: choose it properly.
+- Use a load balancer: run multiple instances and distribute the traffic, like [Nginx](http://nginx.org/en/docs/http/load_balancing.html) or [HAProxy](https://www.digitalocean.com/community/tutorials/an-introduction-to-haproxy-and-load-balancing-concepts).
 - Use a reverse proxy: it performs supporting operations on the requests. It can handle error pages, compression, caching, serving files, and load balancing among other things.
 
 ## Backlog
 
 1. Add some other routes for educational purposes;
-2. Authenticate utilitary function;
+2. Authenticate services from users and collaborative services;
 3. Create and seed an initial (choosable?) database;
 5. Provide different setups for development and production environments (for debugging and performance);
 
