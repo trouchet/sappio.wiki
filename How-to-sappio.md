@@ -83,7 +83,7 @@ At first, we direct logs to the console. The full logging experience happens by 
 
 ### Recommended practices
 
-Good practices for express performance improvement include:
+Express itself suggests several good practices here: https://expressjs.com/en/advanced/best-practice-performance.html. Good practices for express performance improvement include:
 
 - Synchronous and asynchronous functions: do it performatically;
 - Handle exceptions properly, using [try-catch](https://expressjs.com/en/advanced/best-practice-performance.html#use-try-catch) or [promises](https://expressjs.com/en/advanced/best-practice-performance.html#use-promises).
@@ -91,8 +91,6 @@ Good practices for express performance improvement include:
 - Cache request results: your app may not repeat the operation to serve the same request repeatedly.
 - Use a load balancer: run multiple instances of it and distribute the traffic, like [Nginx](http://nginx.org/en/docs/http/load_balancing.html) or [HAProxy](https://www.digitalocean.com/community/tutorials/an-introduction-to-haproxy-and-load-balancing-concepts).
 - Use a reverse proxy: it performs supporting operations on the requests. It can handle error pages, compression, caching, serving files, and load balancing among other things.
-
-Express itself suggests several good practices here: https://expressjs.com/en/advanced/best-practice-performance.html
 
 ## Backlog
 
