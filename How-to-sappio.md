@@ -23,7 +23,7 @@ There are below environment variables for the node app to work properly. We list
 | NUM_PORTS     | Number of listen ports         | 5           | Yes       |
 | JWT_KEY       | string                         | 1234        | Yes       |
 | NODE_ENV      | development/production         | development | No        |
-| LOGTAIL_TOKEN |                                |             | No        |
+| LOGTAIL_TOKEN | string                         |             | No        |
 
 
 ### Build
