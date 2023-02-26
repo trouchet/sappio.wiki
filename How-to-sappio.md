@@ -23,6 +23,8 @@ There are below environment variables for the node app to work properly. We list
 | NUM_PORTS     | Number of listen ports         | 5           | Yes       |
 | JWT_KEY       | string                         | 1234        | Yes       |
 | NODE_ENV      | development/production         | development | No        |
+| LOGTAIL_TOKEN |                                |             | No        |
+
 
 ### Build
 
@@ -78,11 +80,11 @@ __TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those availa
 
 ### Logging
 
-At first, we direct logs to the console. The full logging experience happens by sign-up to [LogTail](https://betterstack.com/logtail) and adequate environment variable ```.env``` fill up with row ```LOGTAIL_TOKEN=XXXXX```. The string ```XXXXX``` refers to the respective provided token string.
+At first, we direct logs to the console. The full logging experience happens by sign-up to [LogTail](https://logtail.com/users/sign-in) and adequate environment variable ```.env``` fill up with row ```LOGTAIL_TOKEN=XXXXX```. The string ```XXXXX``` refers to the respective provided token string.
 
 ## Recommended practices
 
-Express itself suggests several good practices here: https://expressjs.com/en/advanced/best-practice-performance.html. Good practices for express performance improvement include:
+Express engine itself suggests several good practices here: https://expressjs.com/en/advanced/best-practice-performance.html. Good practices for express performance improvement include:
 
 - Synchronous and asynchronous functions: do it performatively;
 - Handle exceptions properly: by [try-catch](https://expressjs.com/en/advanced/best-practice-performance.html#use-try-catch) or [promises](https://expressjs.com/en/advanced/best-practice-performance.html#use-promises).
