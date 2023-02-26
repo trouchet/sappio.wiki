@@ -18,12 +18,11 @@ There are below environment variables for the node app to work properly. We list
 
 | Name          | Reference description          | Default     | Optional  | 
 |---------------|--------------------------------|-------------|-----------|
-| APP_INIT_PORT | 0-65535                        | 3000        | Yes       |
-| NUM_PORTS     | Mumber of listen ports         | 42          | Yes       |
+| APP_HOST      | 0-65535                        | localhost   | Yes       |
+| APP_PORT      | 0-65535                        | 3000        | No        |
+| NUM_PORTS     | Number of listen ports         | 5           | Yes       |
 | JWT_KEY       | string                         | 1234        | Yes       |
 | NODE_ENV      | development/production         | development | No        |
-| KNEX_ENV      | docker/development/production  | test        | Yes       |
-| LOGTAIL_TOKEN | docker/development/production  | string      | Yes       |
 
 ### Build
 
@@ -56,7 +55,7 @@ After the command run, we will not see the deployed app by command run ```docker
 
 ### Define routes
 
-The available routes are on file ```/core/routes/root.js```. You may either define new routes on this file or create another file in the same folder with the extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/app.js```
+The available routes are on file ```/core/routers/root.js```. You may either define new routes on this file or create another file in the same folder with the extension ```.js```. For the latter, we require to use the defined router on an available app on file ```/core/app.js```
 
 In both cases, we utilize the library [swagger-jsdoc](https://www.npmjs.com/package/swagger-jsdoc) to interpret the comments near routes. However, the documentation on the library
 [swagger-autogen](https://www.npmjs.com/package/swagger-autogen#schema-and-definitions) is useful for route extension. We define the swagger route on ```$host/swagger```
@@ -71,10 +70,11 @@ We may go on the browser and type in the URL field the text ```$APP_HOST:$APP_PO
 2. ```/all```: It lists all available routes;
 3. ```/token```: It provides a JWT token;
 4. ```/healthcheck```: It provides a health object;
+4. ```/health```: It provides other health object;
 5. ```/swagger```: It renders a page with available gathered routes;
 6. ```/status```: It displays a rudimentary machine usage and app availability UI;
 
-__TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those available on project root folder ```/config/.env```
+__TAKE NOTE__: Both variables ```APP_HOST``` and ```APP_PORT``` are those available on file ```.env``` at project root folder.
 
 ### Logging
 
